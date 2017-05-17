@@ -4,7 +4,7 @@
 
 ## Logfile related
 
- * Automatically extract logs from an Elekta linac, parse and store them within a database 
+ * [Too vendor specific] Automatically extract logs from an Elekta linac, parse and store them within a database 
  * Create a tool to search/compare/plot log files
 
 ## QATrack plus related
